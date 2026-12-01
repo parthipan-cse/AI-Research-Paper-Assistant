@@ -1,0 +1,16 @@
+{
+    "author": "Student",
+    "title": "Applications of Artificial Intelligence in Healthcare",
+    "topic": "Artificial Intelligence in Healthcare",
+    "objective": "To study how AI can support medical diagnosis",
+    "problem": "Delays in diagnosis and limited access to healthcare services",
+    "methodology": "Literature-based research using published studies",
+    "findings": "AI tools may support medical professionals in analysing information",
+    "previous_research": "Previous studies have explored machine learning in disease detection and medical image analysis",
+    "reference": {
+        "author": "Enter a verified author",
+        "year": "2024",
+        "title": "Enter a verified research paper title",
+        "journal": "Enter a verified journal name"
+    }
+}
